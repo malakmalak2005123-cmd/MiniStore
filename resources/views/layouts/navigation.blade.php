@@ -25,7 +25,7 @@
                         {{ __('Clients') }}
                     </x-nav-link>
                     <x-nav-link :href="route('commandes.index')" :active="request()->routeIs('commandes.*')">
-                        {{ __('Commandes') }}
+                        {{ __('Orders') }}
                     </x-nav-link>
                 </div>
             </div>
@@ -92,7 +92,7 @@
                 {{ __('Clients') }}
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('commandes.index')" :active="request()->routeIs('commandes.*')">
-                {{ __('Commandes') }}
+                {{ __('Orders') }}
             </x-responsive-nav-link>
         </div>
 

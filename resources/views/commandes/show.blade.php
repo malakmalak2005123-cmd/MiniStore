@@ -1,7 +1,7 @@
 <x-app-layout>
     <x-slot name="header">
         <h2 class="font-semibold text-xl text-gray-800 dark:text-gray-200 leading-tight">
-            {{ __('Commande Details') }}
+            {{ __('Order Details') }}
         </h2>
     </x-slot>
 
@@ -10,7 +10,7 @@
             <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <div class="mb-6">
-                        <h3 class="text-xl font-bold mb-2">Commande #{{ $commande->id }}</h3>
+                        <h3 class="text-xl font-bold mb-2">Order #{{ $commande->id }}</h3>
                         <p class="text-gray-600">Client: <span class="font-semibold">{{ $commande->client->name }}</span> ({{ $commande->client->email }})</p>
                         <p class="text-gray-600">Date: {{ $commande->created_at->format('Y-m-d H:i') }}</p>
                     </div>
@@ -50,7 +50,7 @@
                         <form action="{{ route('commandes.destroy', $commande->id) }}" method="POST" class="inline-block" onsubmit="return confirm('Are you sure?');">
                             @csrf
                             @method('DELETE')
-                            <button type="submit" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded">Delete Commande</button>
+                            <button type="submit" class="bg-red-500 hover:bg-red-700 text-white font-bold py-2 px-4 rounded">Delete Order</button>
                         </form>
                     </div>
                 </div>

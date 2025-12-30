@@ -13,7 +13,8 @@ Route::middleware('auth')->group(function() {
 
 
 Route::get('/', function () {
-    return view('welcome');
+    $products = \App\Models\Product::latest()->take(8)->get();
+    return view('welcome', compact('products'));
 });
 
 Route::get('/dashboard', function () {
